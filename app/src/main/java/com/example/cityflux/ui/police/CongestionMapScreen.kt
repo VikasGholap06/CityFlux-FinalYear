@@ -399,12 +399,12 @@ fun CongestionMapScreen(
         } catch (_: Exception) {}
     }
 
-    // ── Camera State — always opens on Solapur city ──
-    val solapurCity = LatLng(17.6599, 75.9064) // Solapur, Maharashtra
-    val defaultLocation = solapurCity
+    // ── Camera State — always opens on Chhatrapati Sambhajinagar ──
+    val cityCenter = LatLng(19.8762, 75.3433) // Chhatrapati Sambhajinagar, Maharashtra
+    val defaultLocation = cityCenter
     val cameraPositionState = rememberCameraPositionState {
-        // Zoom 12 shows the full Solapur city within city boundaries
-        position = CameraPosition.fromLatLngZoom(solapurCity, 12f)
+        // Zoom 12 shows the full Chhatrapati Sambhajinagar city within city boundaries
+        position = CameraPosition.fromLatLngZoom(cityCenter, 12f)
     }
 
     // ── Map Properties ──

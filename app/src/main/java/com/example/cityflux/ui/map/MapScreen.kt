@@ -149,12 +149,12 @@ fun MapScreen(
         } catch (_: Exception) { /* graceful fallback */ }
     }
 
-    // ── Camera / Map State — always opens on Solapur city ──
-    val solapurCity = LatLng(17.6599, 75.9064) // Solapur, Maharashtra
-    val defaultLocation = solapurCity
+    // ── Camera / Map State — always opens on Chhatrapati Sambhajinagar ──
+    val cityCenter = LatLng(19.8762, 75.3433) // Chhatrapati Sambhajinagar, Maharashtra
+    val defaultLocation = cityCenter
     val cameraPositionState = rememberCameraPositionState {
-        // Zoom 12 shows the full Solapur city within city boundaries
-        position = CameraPosition.fromLatLngZoom(solapurCity, 12f)
+        // Zoom 12 shows the full Chhatrapati Sambhajinagar city within city boundaries
+        position = CameraPosition.fromLatLngZoom(cityCenter, 12f)
     }
 
     // ── Map Type Toggle ──
@@ -2729,10 +2729,10 @@ private fun parseRoadLatLng(roadId: String): LatLng? {
             return LatLng(lat, lng)
         }
     }
-    // Hash-based fallback: deterministic position around Solapur city center
+    // Hash-based fallback: deterministic position around Chhatrapati Sambhajinagar city center
     val hash = roadId.hashCode()
-    val baseLat = 17.6599 + (hash % 100) * 0.0005
-    val baseLng = 75.9064 + ((hash / 100) % 100) * 0.0005
+    val baseLat = 19.8762 + (hash % 100) * 0.0005
+    val baseLng = 75.3433 + ((hash / 100) % 100) * 0.0005
     return LatLng(baseLat, baseLng)
 }
 

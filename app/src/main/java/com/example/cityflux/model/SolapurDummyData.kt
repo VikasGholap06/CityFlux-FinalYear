@@ -1,9 +1,9 @@
 package com.example.cityflux.model
 
 /**
- * Dummy live user locations on real Solapur city roads.
+ * Dummy live user locations on real Chhatrapati Sambhajinagar city roads.
  * Used to demonstrate live citizen tracking and traffic congestion on map screens.
- * 60 users spread across major Solapur roads/areas with road-based congestion levels.
+ * 60 users spread across major Chhatrapati Sambhajinagar roads/areas with road-based congestion levels.
  */
 object SolapurDummyData {
 
@@ -25,7 +25,7 @@ object SolapurDummyData {
     )
 
     /**
-     * 12 major Solapur roads with predefined congestion levels based on traffic patterns.
+     * 12 major Chhatrapati Sambhajinagar roads with predefined congestion levels based on traffic patterns.
      * HIGH congestion: Market areas, bus stands, railway station (avg speed < 15 km/h)
      * MEDIUM congestion: Hospital roads, shopping areas (avg speed 15-35 km/h)
      * LOW congestion: Highways, outer roads (avg speed > 35 km/h)
@@ -33,37 +33,37 @@ object SolapurDummyData {
     val solapurRoads: List<SolapurRoad> = listOf(
         // ── HIGH CONGESTION (Red zones) ──
         SolapurRoad(
-            id = "road_17.6715_75.9164",
-            name = "Railway Station Road",
-            centerLat = 17.6715,
-            centerLng = 75.9164,
+            id = "road_19.8762_75.3433",
+            name = "Kranti Chowk",
+            centerLat = 19.8762,
+            centerLng = 75.3433,
             congestionLevel = "HIGH",
             avgSpeed = 12,
             userCount = 5
         ),
         SolapurRoad(
-            id = "road_17.6650_75.9100",
-            name = "Budhwar Peth Market",
-            centerLat = 17.6650,
-            centerLng = 75.9100,
+            id = "road_19.8460_75.3152",
+            name = "City Chowk Market",
+            centerLat = 19.8460,
+            centerLng = 75.3152,
             congestionLevel = "HIGH",
             avgSpeed = 10,
             userCount = 5
         ),
         SolapurRoad(
-            id = "road_17.6700_75.9050",
-            name = "Central Bus Stand",
-            centerLat = 17.6700,
-            centerLng = 75.9050,
+            id = "road_19.8680_75.3490",
+            name = "Central Bus Stand (MSRTC)",
+            centerLat = 19.8680,
+            centerLng = 75.3490,
             congestionLevel = "HIGH",
             avgSpeed = 12,
             userCount = 5
         ),
         SolapurRoad(
-            id = "road_17.6702_75.9063",
-            name = "Siddheshwar Temple Area",
-            centerLat = 17.6702,
-            centerLng = 75.9063,
+            id = "road_19.8853_75.3202",
+            name = "Bibi Ka Maqbara Road",
+            centerLat = 19.8853,
+            centerLng = 75.3202,
             congestionLevel = "HIGH",
             avgSpeed = 5,
             userCount = 2
@@ -71,46 +71,46 @@ object SolapurDummyData {
 
         // ── MEDIUM CONGESTION (Orange zones) ──
         SolapurRoad(
-            id = "road_17.6530_75.9130",
-            name = "Civil Hospital Road",
-            centerLat = 17.6530,
-            centerLng = 75.9130,
+            id = "road_19.8590_75.3410",
+            name = "Jalna Road (MGM Hospital)",
+            centerLat = 19.8590,
+            centerLng = 75.3410,
             congestionLevel = "MEDIUM",
             avgSpeed = 35,
             userCount = 5
         ),
         SolapurRoad(
-            id = "road_17.6550_75.9050",
-            name = "South Sadar Bazar",
-            centerLat = 17.6550,
-            centerLng = 75.9050,
+            id = "road_19.8500_75.3300",
+            name = "Gulmandi Shopping Area",
+            centerLat = 19.8500,
+            centerLng = 75.3300,
             congestionLevel = "MEDIUM",
             avgSpeed = 28,
             userCount = 5
         ),
         SolapurRoad(
-            id = "road_17.6580_75.9080",
-            name = "Murarji Peth Shopping",
-            centerLat = 17.6580,
-            centerLng = 75.9080,
+            id = "road_19.8710_75.3550",
+            name = "Nirala Bazar",
+            centerLat = 19.8710,
+            centerLng = 75.3550,
             congestionLevel = "MEDIUM",
             avgSpeed = 38,
             userCount = 5
         ),
         SolapurRoad(
-            id = "road_17.6450_75.9200",
-            name = "College Road",
-            centerLat = 17.6450,
-            centerLng = 75.9200,
+            id = "road_19.8780_75.3700",
+            name = "University Road (BAMU)",
+            centerLat = 19.8780,
+            centerLng = 75.3700,
             congestionLevel = "MEDIUM",
             avgSpeed = 21,
             userCount = 4
         ),
         SolapurRoad(
-            id = "road_17.6599_75.9064",
-            name = "City Center / Main Road",
-            centerLat = 17.6599,
-            centerLng = 75.9064,
+            id = "road_19.8650_75.3350",
+            name = "Connaught Place / Samarth Nagar",
+            centerLat = 19.8650,
+            centerLng = 75.3350,
             congestionLevel = "MEDIUM",
             avgSpeed = 28,
             userCount = 5
@@ -118,28 +118,28 @@ object SolapurDummyData {
 
         // ── LOW CONGESTION (Green zones) ──
         SolapurRoad(
-            id = "road_17.6580_75.9250",
-            name = "Akkalkot Road (NH52)",
-            centerLat = 17.6580,
-            centerLng = 75.9250,
+            id = "road_19.8900_75.3600",
+            name = "Jalna Road (East Highway)",
+            centerLat = 19.8900,
+            centerLng = 75.3600,
             congestionLevel = "LOW",
             avgSpeed = 45,
             userCount = 5
         ),
         SolapurRoad(
-            id = "road_17.6750_75.9100",
-            name = "Vijapur Road (Highway)",
-            centerLat = 17.6750,
-            centerLng = 75.9100,
+            id = "road_19.9000_75.3100",
+            name = "Ahmednagar Road (North Highway)",
+            centerLat = 19.9000,
+            centerLng = 75.3100,
             congestionLevel = "LOW",
             avgSpeed = 50,
             userCount = 5
         ),
         SolapurRoad(
-            id = "road_17.6450_75.9200",
-            name = "Hotgi Road (South)",
-            centerLat = 17.6350,
-            centerLng = 75.9190,
+            id = "road_19.8300_75.3000",
+            name = "Paithan Road (South)",
+            centerLat = 19.8300,
+            centerLng = 75.3000,
             congestionLevel = "LOW",
             avgSpeed = 65,
             userCount = 5
@@ -163,58 +163,58 @@ object SolapurDummyData {
      */
     val dummyTrafficCameras: List<TrafficCamera> = listOf(
         TrafficCamera(
-            id = "cam_railway_station",
-            name = "Railway Station Camera",
-            latitude = 17.6715,
-            longitude = 75.9164,
+            id = "cam_kranti_chowk",
+            name = "Kranti Chowk Camera",
+            latitude = 19.8762,
+            longitude = 75.3433,
             vehicleCount = 82,
             lastUpdated = System.currentTimeMillis()
         ),
         TrafficCamera(
-            id = "cam_budhwar_peth",
-            name = "Budhwar Peth Camera",
-            latitude = 17.6650,
-            longitude = 75.9100,
+            id = "cam_city_chowk",
+            name = "City Chowk Camera",
+            latitude = 19.8460,
+            longitude = 75.3152,
             vehicleCount = 76,
             lastUpdated = System.currentTimeMillis()
         ),
         TrafficCamera(
             id = "cam_bus_stand",
             name = "Central Bus Stand Camera",
-            latitude = 17.6700,
-            longitude = 75.9050,
+            latitude = 19.8680,
+            longitude = 75.3490,
             vehicleCount = 68,
             lastUpdated = System.currentTimeMillis()
         ),
         TrafficCamera(
-            id = "cam_civil_hospital",
-            name = "Civil Hospital Camera",
-            latitude = 17.6530,
-            longitude = 75.9130,
+            id = "cam_mgm_hospital",
+            name = "MGM Hospital Road Camera",
+            latitude = 19.8590,
+            longitude = 75.3410,
             vehicleCount = 49,
             lastUpdated = System.currentTimeMillis()
         ),
         TrafficCamera(
-            id = "cam_city_center",
-            name = "City Center Camera",
-            latitude = 17.6599,
-            longitude = 75.9064,
+            id = "cam_connaught_place",
+            name = "Connaught Place Camera",
+            latitude = 19.8650,
+            longitude = 75.3350,
             vehicleCount = 38,
             lastUpdated = System.currentTimeMillis()
         ),
         TrafficCamera(
-            id = "cam_akkalkot_road",
-            name = "Akkalkot Road Camera",
-            latitude = 17.6580,
-            longitude = 75.9250,
+            id = "cam_jalna_road",
+            name = "Jalna Road Camera",
+            latitude = 19.8900,
+            longitude = 75.3600,
             vehicleCount = 22,
             lastUpdated = System.currentTimeMillis()
         ),
         TrafficCamera(
-            id = "cam_vijapur_road",
-            name = "Vijapur Road Camera",
-            latitude = 17.6750,
-            longitude = 75.9100,
+            id = "cam_ahmednagar_road",
+            name = "Ahmednagar Road Camera",
+            latitude = 19.9000,
+            longitude = 75.3100,
             vehicleCount = 16,
             lastUpdated = System.currentTimeMillis()
         )
@@ -284,99 +284,99 @@ object SolapurDummyData {
     )
 
     /**
-     * 60 dummy live users positioned on major Solapur city roads.
-     * Coordinates are on real Solapur roads: Railway Station Road, Budhwar Peth,
-     * Akkalkot Road, South Sadar Bazar, Vijapur Road, Hotgi Road, etc.
+     * 60 dummy live users positioned on major Chhatrapati Sambhajinagar city roads.
+     * Coordinates are on real Chhatrapati Sambhajinagar roads: Kranti Chowk, City Chowk,
+     * Jalna Road, Gulmandi, Nirala Bazar, Paithan Road, etc.
      */
     val dummyUsers: Map<String, LiveUserLocation> = buildMap {
 
         // Data: (lat, lng, speed, heading)
         val roadUsers = listOf(
-            // ── Railway Station Road / Main City Center ──
-            Triple(17.6599, 75.9064, 25 to 90.0),   // user_001 - City Center Mall
-            Triple(17.6610, 75.9080, 30 to 92.0),   // user_002
-            Triple(17.6625, 75.9095, 22 to 88.0),   // user_003
-            Triple(17.6640, 75.9110, 28 to 270.0),  // user_004 (returning)
-            Triple(17.6655, 75.9125, 35 to 270.0),  // user_005
+            // ── Kranti Chowk / Connaught Place / Samarth Nagar ──
+            Triple(19.8762, 75.3433, 25 to 90.0),   // user_001 - Kranti Chowk
+            Triple(19.8750, 75.3420, 30 to 92.0),   // user_002
+            Triple(19.8740, 75.3410, 22 to 88.0),   // user_003
+            Triple(19.8730, 75.3400, 28 to 270.0),  // user_004 (returning)
+            Triple(19.8720, 75.3390, 35 to 270.0),  // user_005
 
-            // ── Railway Station Area ──
-            Triple(17.6715, 75.9164, 18 to 180.0),  // user_006 - Railway Station
-            Triple(17.6700, 75.9150, 12 to 0.0),    // user_007
-            Triple(17.6685, 75.9135, 20 to 180.0),  // user_008
-            Triple(17.6670, 75.9120, 15 to 180.0),  // user_009
-            Triple(17.6655, 75.9105, 22 to 0.0),    // user_010
+            // ── Railway Station / CBS Area ──
+            Triple(19.8680, 75.3490, 18 to 180.0),  // user_006 - CBS
+            Triple(19.8670, 75.3480, 12 to 0.0),    // user_007
+            Triple(19.8660, 75.3470, 20 to 180.0),  // user_008
+            Triple(19.8690, 75.3500, 15 to 180.0),  // user_009
+            Triple(19.8695, 75.3510, 22 to 0.0),    // user_010
 
-            // ── Budhwar Peth Market ──
-            Triple(17.6650, 75.9100, 10 to 90.0),   // user_011 - Market Area
-            Triple(17.6645, 75.9090, 8  to 180.0),  // user_012
-            Triple(17.6640, 75.9080, 12 to 0.0),    // user_013
-            Triple(17.6635, 75.9070, 15 to 270.0),  // user_014
-            Triple(17.6630, 75.9060, 6  to 90.0),   // user_015
+            // ── City Chowk Market ──
+            Triple(19.8460, 75.3152, 10 to 90.0),   // user_011 - City Chowk
+            Triple(19.8455, 75.3145, 8  to 180.0),  // user_012
+            Triple(19.8450, 75.3138, 12 to 0.0),    // user_013
+            Triple(19.8465, 75.3160, 15 to 270.0),  // user_014
+            Triple(19.8470, 75.3168, 6  to 90.0),   // user_015
 
-            // ── Civil Hospital / Medical Road ──
-            Triple(17.6530, 75.9130, 35 to 315.0),  // user_016
-            Triple(17.6520, 75.9120, 40 to 315.0),  // user_017
-            Triple(17.6510, 75.9110, 30 to 135.0),  // user_018
-            Triple(17.6500, 75.9100, 38 to 135.0),  // user_019
-            Triple(17.6490, 75.9090, 42 to 315.0),  // user_020
+            // ── Jalna Road / MGM Hospital ──
+            Triple(19.8590, 75.3410, 35 to 315.0),  // user_016
+            Triple(19.8580, 75.3400, 40 to 315.0),  // user_017
+            Triple(19.8570, 75.3390, 30 to 135.0),  // user_018
+            Triple(19.8600, 75.3420, 38 to 135.0),  // user_019
+            Triple(19.8610, 75.3430, 42 to 315.0),  // user_020
 
-            // ── Akkalkot Road (Eastern Highway) ──
-            Triple(17.6580, 75.9250, 50 to 90.0),   // user_021
-            Triple(17.6585, 75.9300, 45 to 90.0),   // user_022
-            Triple(17.6590, 75.9350, 38 to 270.0),  // user_023
-            Triple(17.6595, 75.9400, 42 to 270.0),  // user_024
-            Triple(17.6600, 75.9450, 30 to 90.0),   // user_025
+            // ── Jalna Road East (Highway) ──
+            Triple(19.8900, 75.3600, 50 to 90.0),   // user_021
+            Triple(19.8910, 75.3650, 45 to 90.0),   // user_022
+            Triple(19.8920, 75.3700, 38 to 270.0),  // user_023
+            Triple(19.8930, 75.3750, 42 to 270.0),  // user_024
+            Triple(19.8940, 75.3800, 30 to 90.0),   // user_025
 
-            // ── South Sadar Bazar ──
-            Triple(17.6550, 75.9050, 28 to 225.0),  // user_026
-            Triple(17.6540, 75.9040, 32 to 225.0),  // user_027
-            Triple(17.6530, 75.9030, 25 to 45.0),   // user_028
-            Triple(17.6520, 75.9020, 36 to 225.0),  // user_029
-            Triple(17.6510, 75.9010, 20 to 45.0),   // user_030
+            // ── Gulmandi Shopping Area ──
+            Triple(19.8500, 75.3300, 28 to 225.0),  // user_026
+            Triple(19.8490, 75.3290, 32 to 225.0),  // user_027
+            Triple(19.8480, 75.3280, 25 to 45.0),   // user_028
+            Triple(19.8510, 75.3310, 36 to 225.0),  // user_029
+            Triple(19.8520, 75.3320, 20 to 45.0),   // user_030
 
-            // ── Vijapur Road (North Highway) ──
-            Triple(17.6750, 75.9100, 55 to 0.0),    // user_031
-            Triple(17.6800, 75.9095, 50 to 0.0),    // user_032
-            Triple(17.6850, 75.9090, 45 to 180.0),  // user_033
-            Triple(17.6900, 75.9085, 52 to 180.0),  // user_034
-            Triple(17.6950, 75.9080, 48 to 0.0),    // user_035
+            // ── Ahmednagar Road (North Highway) ──
+            Triple(19.9000, 75.3100, 55 to 0.0),    // user_031
+            Triple(19.9050, 75.3090, 50 to 0.0),    // user_032
+            Triple(19.9100, 75.3080, 45 to 180.0),  // user_033
+            Triple(19.9150, 75.3070, 52 to 180.0),  // user_034
+            Triple(19.9200, 75.3060, 48 to 0.0),    // user_035
 
-            // ── Hotgi Road (South) ──
-            Triple(17.6450, 75.9200, 65 to 180.0),  // user_036
-            Triple(17.6400, 75.9195, 70 to 180.0),  // user_037
-            Triple(17.6350, 75.9190, 68 to 0.0),    // user_038
-            Triple(17.6300, 75.9185, 60 to 0.0),    // user_039
-            Triple(17.6250, 75.9180, 72 to 180.0),  // user_040
+            // ── Paithan Road (South) ──
+            Triple(19.8300, 75.3000, 65 to 180.0),  // user_036
+            Triple(19.8250, 75.2990, 70 to 180.0),  // user_037
+            Triple(19.8200, 75.2980, 68 to 0.0),    // user_038
+            Triple(19.8150, 75.2970, 60 to 0.0),    // user_039
+            Triple(19.8100, 75.2960, 72 to 180.0),  // user_040
 
-            // ── Bus Stand / Central Bus Station Area ──
-            Triple(17.6700, 75.9050, 15 to 0.0),    // user_041
-            Triple(17.6695, 75.9040, 12 to 180.0),  // user_042
-            Triple(17.6690, 75.9030, 18 to 0.0),    // user_043
-            Triple(17.6685, 75.9020, 10 to 180.0),  // user_044
-            Triple(17.6680, 75.9010, 8  to 0.0),    // user_045
+            // ── Central Bus Stand / MSRTC Area ──
+            Triple(19.8685, 75.3495, 15 to 0.0),    // user_041
+            Triple(19.8675, 75.3485, 12 to 180.0),  // user_042
+            Triple(19.8665, 75.3475, 18 to 0.0),    // user_043
+            Triple(19.8655, 75.3465, 10 to 180.0),  // user_044
+            Triple(19.8645, 75.3455, 8  to 0.0),    // user_045
 
-            // ── Murarji Peth / Shopping Complex ──
-            Triple(17.6580, 75.9080, 40 to 315.0),  // user_046
-            Triple(17.6575, 75.9070, 35 to 315.0),  // user_047
-            Triple(17.6570, 75.9060, 45 to 135.0),  // user_048
-            Triple(17.6565, 75.9050, 38 to 135.0),  // user_049
-            Triple(17.6560, 75.9040, 30 to 315.0),  // user_050
+            // ── Nirala Bazar / Shopping Complex ──
+            Triple(19.8710, 75.3550, 40 to 315.0),  // user_046
+            Triple(19.8705, 75.3540, 35 to 315.0),  // user_047
+            Triple(19.8700, 75.3530, 45 to 135.0),  // user_048
+            Triple(19.8715, 75.3560, 38 to 135.0),  // user_049
+            Triple(19.8720, 75.3570, 30 to 315.0),  // user_050
 
-            // ── Sports Stadium Area ──
-            Triple(17.6620, 75.9150, 45 to 45.0),   // user_051
-            Triple(17.6630, 75.9160, 50 to 45.0),   // user_052
-            Triple(17.6640, 75.9170, 42 to 225.0),  // user_053
-            Triple(17.6650, 75.9180, 48 to 225.0),  // user_054
+            // ── Cidco / N-5 Area ──
+            Triple(19.8820, 75.3500, 45 to 45.0),   // user_051
+            Triple(19.8830, 75.3510, 50 to 45.0),   // user_052
+            Triple(19.8840, 75.3520, 42 to 225.0),  // user_053
+            Triple(19.8850, 75.3530, 48 to 225.0),  // user_054
 
-            // ── College Road / University Area ──
-            Triple(17.6450, 75.9200, 20 to 90.0),   // user_055
-            Triple(17.6455, 75.9210, 18 to 90.0),   // user_056
-            Triple(17.6460, 75.9220, 22 to 270.0),  // user_057
-            Triple(17.6465, 75.9230, 25 to 270.0),  // user_058
+            // ── University Road / BAMU Area ──
+            Triple(19.8780, 75.3700, 20 to 90.0),   // user_055
+            Triple(19.8785, 75.3710, 18 to 90.0),   // user_056
+            Triple(19.8790, 75.3720, 22 to 270.0),  // user_057
+            Triple(19.8795, 75.3730, 25 to 270.0),  // user_058
 
-            // ── Siddheshwar Temple Area ──
-            Triple(17.6702, 75.9063, 5  to 0.0),    // user_059 (nearly stopped)
-            Triple(17.6708, 75.9070, 0  to 90.0)    // user_060 (stopped)
+            // ── Bibi Ka Maqbara Area ──
+            Triple(19.8853, 75.3202, 5  to 0.0),    // user_059 (nearly stopped)
+            Triple(19.8860, 75.3210, 0  to 90.0)    // user_060 (stopped)
         )
 
         val now = System.currentTimeMillis()
